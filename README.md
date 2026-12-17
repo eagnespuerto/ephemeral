@@ -52,6 +52,22 @@ Other things:
 - **Share link**: the whole session goes into the URL, compressed. Your own location is left out.
 - **Live Scout list**: pick any object now on the NEO Confirmation Page and see its orbit samples.
 
+## Read observations
+
+The second tab walks through a set of astrometric observations in four pictures: one 80-column line field by field, the arc on a timeline, the track on the sky, and what the speed says about distance. Open it directly at [`#learn`](https://eagnespuerto.github.io/ephemeral/#learn).
+
+| Example | What it teaches |
+|---|---|
+| NEO 2014 JV79 | A two-night arc. Moves too fast for anything beyond Earth. |
+| TNO 2026 ED138 | Ten years of slow loops, 20° off the ecliptic. |
+| NEO 101955 Bennu | A packed number plus its old provisional designation; several Earth passes. |
+| Mini-moon 2026 QQ8 | Crosses 25° of sky in four days: only something a few lunar distances away does that. |
+| Ceres | Piazzi's 1801 lines next to 2025 CCD nights. Speed gives 2.5 au. |
+| Pluto | A 1914 precovery and the 1930 discovery plates. Speed gives 35 au. |
+| Himalia (Jupiter VI) | Every position sits inside Jupiter's Hill sphere. An *Around Jupiter* view takes out the planet's motion. |
+
+You can also paste your own lines; they stay in the browser. The distance from speed assumes a circular orbit seen at opposition, so treat it as a rough guide.
+
 ## Pasting an ephemeris
 
 Ephemeral reads these formats:
@@ -148,6 +164,8 @@ js/chart.js           RA/Dec chart
 js/space.js           Space View
 js/scout.js           Scout lookup (proxy -> live -> snapshot)
 js/search.js          name search: Horizons, MPC, Scout
+js/learn.js           Read observations tab
+js/tabs.js            top tabs
 data/                 stars, constellation lines, MPC obscodes, sample ephemeris
 tools/                data and Scout snapshot scripts, dev proxy, screenshots
 worker/               Cloudflare Worker proxy for Horizons, MPC and Scout
@@ -161,6 +179,7 @@ worker/               Cloudflare Worker proxy for Horizons, MPC and Scout
 - Tentative orbits: [NASA/JPL CNEOS Scout](https://cneos.jpl.nasa.gov/scout/).
 - Ephemerides from name search: [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/) and the [MPC Ephemeris Service](https://minorplanetcenter.net/iau/MPEph/MPEph.html).
 - Sample ephemeris: [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/).
+- Observations in `data/learn/`: [Minor Planet Center](https://www.minorplanetcenter.net/) observation database.
 
 ## License
 

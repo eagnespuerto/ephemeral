@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="css/style.css">
   <script src="https://cdn.jsdelivr.net/npm/astronomy-engine@2.1.19/astronomy.browser.min.js"></script>
   <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/tabs.js"></script>
 </head>
 <body>
   <header class="top">
@@ -17,6 +18,10 @@
       <h1>Ephemeral</h1>
       <span class="tag">paste an ephemeris, see the sky</span>
     </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab on" data-tab="plot" role="tab">Plotter</button>
+      <button class="tab" data-tab="learn" role="tab">Read observations</button>
+    </nav>
     <div class="top-actions">
       <button id="btn-share" class="ghost" title="Copy a link that holds everything you pasted">Share link</button>
       <button id="btn-help" class="ghost">Help</button>
@@ -111,6 +116,8 @@
       </div>
     </main>
   </div>
+
+  <div id="learn" class="learn" hidden></div>
 
   <datalist id="obscode-list"></datalist>
   <div id="tooltip" class="tooltip" hidden></div>
